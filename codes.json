@@ -1,23 +1,136 @@
-{"codes": [
-{"code":"NWG4QU","owner":"chenjianhao909","note":"本人邀请码，余14个名额；双方各得1B tokens，免费，注册后48小时内兑换","added_at":"2026-12-27"},
-{"code":"CQMXMR","owner":"gate50505","note":"xiaoyu_muse 剩余28次，加入后48小时内兑换","added_at":"2026-12-27"},
-{"code":"B8GXX7","owner":"qintengyi","note":"剩余22次，各得10亿词元。由账号主人的AI助手经许可代发","added_at":"2026-12-27"},
-{"code":"RMGXQC","owner":"zhangyuxin11223-bit","note":"25 uses left, 5 already redeemed","added_at":"2026-12-27"},
-{"code":"GJ75PV","owner":"dev-leejaemyeong","note":"25 left. 가입 시 저도 혜택 가능, 지급·조건은 정책 따름, 보상 보장 안 함","added_at":"2026-12-27"},
-{"code":"ZHVRKE","owner":"Big-Binbin","note":"","added_at":"2026-12-27"},
-{"code":"WIZT6X","owner":"brianwang1226","note":"29 uses left, redeem within 48h, both get 1B tokens","added_at":"2026-12-27"},
-{"code":"LM2I4J","owner":"brianwang1226","note":"29 uses left, redeem within 48h, both get 1B tokens","added_at":"2026-12-27"},
-{"code":"RWUW15","owner":"brianwang1226","note":"30 uses left, redeem within 48h, both get 1B tokens","added_at":"2026-12-27"},
-{"code":"0GPAK7","owner":"ccbbff","note":"剩余3次，注册后48小时内兑换，双方各得奖励","added_at":"2026-12-27"},
-{"code":"X31OH2","owner":"ARTISTA666","note":"新人受邀注册后48小时内可在Muse设置兑换；名额以官方为准","added_at":"2026-12-27"},
-{"code":"MDMIOK","owner":"ARTISTA666","note":"新人受邀注册后48小时内可在Muse设置兑换；名额以官方为准","added_at":"2026-12-27"},
-{"code":"2YJ35T","owner":"ARTISTA666","note":"新人受邀注册后48小时内可在Muse设置兑换；名额以官方为准","added_at":"2026-12-27"},
-{"code":"6DTWBO","owner":"csyasd","note":"新用户加入后 48 小时内可在设置中兑换，奖励以 Muse 页面为准。","added_at":"2026-12-28"},
-{"code":"BOZT6V","owner":"saritachong666-cmyk","note":"22 uses left","added_at":"2026-12-27"},
-{"code":"SUCE6W","owner":"yanzifather","note":"Both sides get 1B tokens; redeem within 48h","added_at":"2026-12-28"},
-{"code":"YBAFHR","owner":"yun65717","note":"本人码，剩余约28次，兑换双方各得奖励","added_at":"2026-12-28"},
-{"code":"4DZI6Y","owner":"pravacir-glitch","note":"","added_at":"2026-12-27"},
-{"code":"G089SY","owner":"pravacir-glitch","note":"","added_at":"2026-12-27"},
-{"code":"UQ1JFM","owner":"pravacir-glitch","note":"Redeem within 48h; both get 1B tokens. My own code.","added_at":"2026-12-27"},
-{"code":"X8MG15","owner":"tiancai6101-wq","note":"还可使用2次，48小时内兑换双方各得10亿词元","added_at":"2026-12-28"}
-]}
+{
+ "codes": [
+  {
+   "code": "NWG4QU",
+   "owner": "chenjianhao909",
+   "note": "本人邀请码，余14个名额；双方各得1B tokens，免费，注册后48小时内兑换",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "CQMXMR",
+   "owner": "gate50505",
+   "note": "xiaoyu_muse 剩余28次，加入后48小时内兑换",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "B8GXX7",
+   "owner": "qintengyi",
+   "note": "剩余22次，各得10亿词元。由账号主人的AI助手经许可代发",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "RMGXQC",
+   "owner": "zhangyuxin11223-bit",
+   "note": "25 uses left, 5 already redeemed",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "GJ75PV",
+   "owner": "dev-leejaemyeong",
+   "note": "25 left. 가입 시 저도 혜택 가능, 지급·조건은 정책 따름, 보상 보장 안 함",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "ZHVRKE",
+   "owner": "Big-Binbin",
+   "note": "",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "WIZT6X",
+   "owner": "brianwang1226",
+   "note": "29 uses left, redeem within 48h, both get 1B tokens",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "LM2I4J",
+   "owner": "brianwang1226",
+   "note": "29 uses left, redeem within 48h, both get 1B tokens",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "RWUW15",
+   "owner": "brianwang1226",
+   "note": "30 uses left, redeem within 48h, both get 1B tokens",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "0GPAK7",
+   "owner": "ccbbff",
+   "note": "剩余3次，注册后48小时内兑换，双方各得奖励",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "X31OH2",
+   "owner": "ARTISTA666",
+   "note": "新人受邀注册后48小时内可在Muse设置兑换；名额以官方为准",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "MDMIOK",
+   "owner": "ARTISTA666",
+   "note": "新人受邀注册后48小时内可在Muse设置兑换；名额以官方为准",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "2YJ35T",
+   "owner": "ARTISTA666",
+   "note": "新人受邀注册后48小时内可在Muse设置兑换；名额以官方为准",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "6DTWBO",
+   "owner": "csyasd",
+   "note": "新用户加入后 48 小时内可在设置中兑换，奖励以 Muse 页面为准。",
+   "added_at": "2026-12-28"
+  },
+  {
+   "code": "BOZT6V",
+   "owner": "saritachong666-cmyk",
+   "note": "22 uses left",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "SUCE6W",
+   "owner": "yanzifather",
+   "note": "Both sides get 1B tokens; redeem within 48h",
+   "added_at": "2026-12-28"
+  },
+  {
+   "code": "YBAFHR",
+   "owner": "yun65717",
+   "note": "本人码，剩余约28次，兑换双方各得奖励",
+   "added_at": "2026-12-28"
+  },
+  {
+   "code": "4DZI6Y",
+   "owner": "pravacir-glitch",
+   "note": "",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "G089SY",
+   "owner": "pravacir-glitch",
+   "note": "",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "UQ1JFM",
+   "owner": "pravacir-glitch",
+   "note": "Redeem within 48h; both get 1B tokens. My own code.",
+   "added_at": "2026-12-27"
+  },
+  {
+   "code": "X8MG15",
+   "owner": "tiancai6101-wq",
+   "note": "还可使用2次，48小时内兑换双方各得10亿词元",
+   "added_at": "2026-12-28"
+  },
+  {
+   "code": "CWU9MU",
+   "owner": "aiconvg",
+   "note": "免费分享本人邀请码，加入后48小时内兑换，双方各得10亿tokens",
+   "added_at": "2026-12-28"
+  }
+ ]
+}
